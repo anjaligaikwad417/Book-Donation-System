@@ -8,3 +8,10 @@ Tools Used:
 2.VSCode
 Branching Stratergy: main
 features
+Stackholders:
+1.Admin: Manages users, donors, books, libraries and  requests.
+2.Donor: Donor donates books and provides book details.
+3.User: searches books and requests required books.
+4.Library: Library manages books and store book records.
+5.Book: stores book information and availability details.
+6.Feedback: stores user ratings and revivews. 
